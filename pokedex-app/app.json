@@ -1,0 +1,66 @@
+{
+  "expo": {
+    "name": "Pokedex IRL",
+    "slug": "pokedex-irl",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#1a1a2e"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.rcrandon.pokedexirl",
+      "infoPlist": {
+        "NSCameraUsageDescription": "This app uses the camera to identify animals for your Pokedex.",
+        "NSLocationWhenInUseUsageDescription": "This app uses your location to determine regional wildlife.",
+        "NSPhotoLibraryUsageDescription": "This app accesses your photos to identify animals."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#1a1a2e"
+      },
+      "package": "com.rcrandon.pokedexirl",
+      "permissions": [
+        "CAMERA",
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "READ_EXTERNAL_STORAGE"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow Pokedex IRL to access your camera to scan animals."
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "Allow Pokedex IRL to use your location to determine regional wildlife."
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow Pokedex IRL to access your photos to identify animals."
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "pokedex-irl"
+      }
+    }
+  }
+}
